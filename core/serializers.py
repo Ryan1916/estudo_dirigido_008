@@ -1,7 +1,22 @@
 from rest_framework import serializers
-from .models import Item
+from .models import Unidades, Sala, Status, Bem
 
-class ItemSerializer(serializers.ModelSerializer):
+class UnidadeSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Item
-        fields = '__all__'
+        model = Unidade
+        fields = "__all__"
+
+class SalaSerializer(serializers.ModelSerializer): 
+    class Meta:
+        model = Sala
+        fields = "__all__"
+
+class StatusSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Status
+        fields = "__all__"
+
+class BemSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Bem
+        fields = "__all__"
