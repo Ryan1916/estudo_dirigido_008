@@ -5,6 +5,8 @@ from .views import (
     StatusListCreate,
     BemListCreate,
     BemDetail,
+    CategoriasListCreate,
+    CategoriasDetail,
 )
 
 urlpatterns = [
@@ -13,4 +15,6 @@ urlpatterns = [
     path("status/", StatusListCreate.as_view()),
     path("bens/", BemListCreate.as_view()),
     path("bens/<int:pk>/", BemDetail.as_view()),
+    path("categorias/", CategoriasListCreate.as_view()),
+    path("categorias/<int:pk>/", CategoriasDetail.as_view()),
 ]  
