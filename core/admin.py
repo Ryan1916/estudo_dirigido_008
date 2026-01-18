@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Unidade, Sala, Status, Bem, Categorias
+from .models import Unidade, Sala, Status, Bem, Categoria
 
 @admin.register(Unidade)
 class UnidadeAdmin(admin.ModelAdmin):
@@ -24,7 +24,7 @@ class BemAdmin(admin.ModelAdmin):
     search_fields = ("nome", "tombo")
     list_filter = ("unidade", "sala", "status")
 
-@admin.register(Categorias)
-class CategoriasAdmin(admin.ModelAdmin):
+@admin.register(Categoria)
+class CategoriaAdmin(admin.ModelAdmin):
     list_display = ("descricao", "nome")
     search_fields = ("nome",)

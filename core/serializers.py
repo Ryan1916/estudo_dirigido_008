@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Unidade, Sala, Status, Bem, Categorias
+from .models import Unidade, Sala, Status, Bem, Categoria
 
 class UnidadeSerializer(serializers.ModelSerializer):
     class Meta:
@@ -24,7 +24,11 @@ class BemSerializer(serializers.ModelSerializer):
         model = Bem
         fields = "__all__"
 
-class CategoriasSerializer(serializers.ModelSerializer):
+class CategoriaSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Categorias
+        model = Categoria
         fields = "__all__"
+        
+class LoginSerializer(serializers.Serializer):
+    username = serializers.CharField()
+    password = serializers.CharField()        

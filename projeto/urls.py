@@ -12,6 +12,7 @@ urlpatterns = [
     path('api/schema.', SpectacularAPIView.as_view(), name='schema'),
     path("openapi/", SpectacularAPIView.as_view(), name="openapi-schema"),
     path("docs/", SpectacularSwaggerView.as_view(), name="swagger-ui"),
+    
 
     # Swagger
     path("openapi/", get_schema_view(
